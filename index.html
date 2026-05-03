@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhumi Kumari | Elite Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/scrollreveal"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth}
+body{background:linear-gradient(135deg,#1a0b2e,#3b0764,#7c3aed,#ec4899);color:#fff;overflow-x:hidden}
+header{position:fixed;top:0;width:100%;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.08);backdrop-filter:blur(14px);z-index:1000}
+nav a{color:#fff;text-decoration:none;margin-left:18px;font-weight:500}
+section{padding:110px 8%;min-height:100vh}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.hero h1{font-size:3.5rem}
+.hero span{background:linear-gradient(90deg,#f9a8d4,#c084fc,#93c5fd);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.subtitle{font-size:1.2rem;margin:20px 0;opacity:.9;max-width:600px}
+.btn{display:inline-block;padding:14px 28px;border-radius:30px;background:linear-gradient(90deg,#ec4899,#8b5cf6);color:#fff;text-decoration:none;font-weight:600;border:none;cursor:pointer;box-shadow:0 10px 25px rgba(0,0,0,.25);transition:.3s}.btn:hover{transform:translateY(-4px) scale(1.03)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:28px}
+.card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:24px;border-radius:24px;backdrop-filter:blur(12px);box-shadow:0 10px 30px rgba(0,0,0,.2);transition:.35s}
+.card:hover{transform:translateY(-8px)}
+.social-links a{display:inline-block;margin:14px 14px 0 0;color:#ffffff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);transition:.3s}.social-links a:hover{background:rgba(255,255,255,.22)}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:2000;justify-content:center;align-items:center;padding:20px}
+.modal-content{background:#fff;color:#111;max-width:900px;width:100%;padding:30px;border-radius:20px;max-height:90vh;overflow:auto}
+.resume-grid{display:grid;grid-template-columns:1fr 2fr;gap:25px}
+.resume-left{background:linear-gradient(180deg,#7c3aed,#ec4899);padding:25px;border-radius:20px;color:#fff}
+.resume-left img{width:140px;height:140px;border-radius:50%;display:block;margin:0 auto 15px;object-fit:cover;border:4px solid #fff}
+.resume-right h3{color:#7c3aed;margin:15px 0 8px}
+@media(max-width:768px){nav{display:none}.hero h1{font-size:2.4rem}.resume-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<h2>Bhumi.dev</h2>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#whyhire">Why Hire Me</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero reveal">
+<div>
+<h1>Hi, I'm <span>Bhumi Kumari</span></h1>
+<p class="subtitle">Frontend Developer & UI Designer focused on crafting responsive, attractive, and user-friendly digital experiences.</p>
+<a href="#projects" class="btn">Explore Projects</a>
+<a href="#" onclick="openResume();return false;" class="btn">View Resume</a>
+<div class="social-links">
+<a href="https://github.com/Bhumi218" target="_blank">GitHub</a>
+<a href="https://www.instagram.com/_bhumi_maurya_95" target="_blank">Instagram</a>
+
+</div>
+</div>
+
+</section>
+
+<section id="about" class="reveal">
+<h2>About Me</h2>
+<div class="card">Creative BCA student passionate about Frontend Development and UI Design. I enjoy building responsive, elegant, and user-focused websites.</div>
+</section>
+
+<section id="skills" class="reveal">
+<h2>Skills</h2>
+<div class="card-grid">
+<div class="card">HTML / CSS / JavaScript ⭐⭐⭐⭐</div>
+<div class="card">Responsive Web Design ⭐⭐⭐⭐</div>
+<div class="card">UI/UX Design Basics ⭐⭐⭐⭐</div>
+<div class="card">Python Programming ⭐⭐⭐</div>
+</div>
+</section>
+
+<section id="projects" class="reveal">
+<h2>Featured Projects</h2>
+<div class="card-grid">
+<div class="card">📘 Smart Tuition Classes Website</div>
+<div class="card">🛍 electronic Shopping App</div>
+<div class="card">🧮 Python Calculator Application</div>
+</div>
+</section>
+
+<section id="whyhire" class="reveal">
+<h2>Why Hire Me</h2>
+<div class="card-grid">
+<div class="card">Creative UI Design Sense</div>
+<div class="card">Responsive Frontend Development</div>
+<div class="card">Quick Learner</div>
+<div class="card">Clean User Experience Focus</div>
+</div>
+</section>
+
+<section id="contact" class="reveal">
+<h2>Contact</h2>
+<div class="card">Email: kumaribhumi433@gmail.com<br>Phone: 9801887253</div>
+</section>
+
+<footer style="text-align:center;padding:30px;opacity:.8;">© 2026 Bhumi Kumari | Designed & Developed by Bhumi</footer>
+
+<div class="modal" id="resumeModal">
+<div class="modal-content">
+<div class="resume-grid">
+<div class="resume-left">
+<h2 style="text-align:center;">Bhumi Kumari</h2>
+<p style="text-align:center;">Frontend Developer / UI Designer</p>
+<hr style="margin:15px 0;opacity:.4">
+<p><strong>Email:</strong><br>kumaribhumi433@gmail.com</p>
+<p><strong>Phone:</strong><br>9801887253</p>
+<p><strong>Languages:</strong><br>Hindi (Fluent), English (Basic)</p>
+</div>
+<div class="resume-right">
+<h2>Professional Resume</h2>
+<h3>Career Objective</h3>
+<p>Creative and detail-oriented BCA student aspiring to build a career in Frontend Development and UI Design. Passionate about creating responsive, user-friendly, and visually appealing websites while continuously improving technical and design skills.</p>
+<h3>Education</h3>
+<p>BCA – CIMAGE College (Expected 2027)</p>
+<p>12th Completed – 2024</p>
+<p>10th Completed – 2022</p>
+<h3>Technical Skills</h3>
+<p>HTML5, CSS, JavaScript, Responsive Web Design, UI/UX Design Basics, Basic Python</p>
+<h3>Projects</h3>
+<p>• Smart Tuition Classes Website (Frontend)</p>
+<p>• electronic Shopping wensite (Frontend)</p>
+<p>• Python Calculator Application</p>
+<h3>Certifications</h3>
+<p>• AI Certification</p>
+<p>• Python Certification</p>
+<br>
+<button onclick="closeResume()" class="btn">Close Resume</button>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+function openResume(){document.getElementById('resumeModal').style.display='flex';}
+function closeResume(){document.getElementById('resumeModal').style.display='none';}
+ScrollReveal().reveal('.reveal',{distance:'50px',duration:1000,origin:'bottom',interval:200});
+</script>
+</body>
+</html>
